@@ -1,16 +1,16 @@
-# 🎬 जंगल में आया हिचकी वाला बादल! ☁️😂
+# 🎬 जंगल में आया हिचकी वाला बादल! (Animated v2 - Real Character Motion!) ☁️😂
 
-YouTube-ready **16:9 HD Hindi 3D Cartoon Video** (`1280×720`, `24 fps`, H.264/AAC, `4:41`, `43.4 MB`) featuring **गोलू, चिंटू, मिन्नी और मिट्ठू**.
+YouTube-ready **16:9 HD Hindi 3D Animated Cartoon Video** (`1280×720`, `24 fps`, H.264/AAC, `4:41`, `63.6 MB`) featuring **गोलू, चिंटू, मिन्नी और मिट्ठू** — now upgraded to **v2 with real character walking, hopping, flying, leaping, chasing, bush crash, rising pond, flying fish, portal entry, purple cloud laugh, spinning potato gag, rainbow rain, pink cloud roar, and voice-over-synced character bouncing!**
 
-![Thumbnail](thumbnail.jpg)
+![Animated v2 Preview](thumbnail_animated_v2.jpg)
 
-## ⬇️ Download Full Merged Video (for YouTube / Gallery)
+## ⬇️ Download Full Animated v2 Video (for YouTube / Gallery)
 
-👉 **[Download jungle_mein_aaya_hichki_wala_badal_final.mp4 (43.4 MB)](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/jungle_mein_aaya_hichki_wala_badal_final.mp4)**
+👉 **[Download jungle_mein_aaya_hichki_wala_badal_animated_v2.mp4 (63.6 MB)](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/jungle_mein_aaya_hichki_wala_badal_animated_v2.mp4)**
 
-*(Tap the link above — it downloads straight to your phone/PC Downloads folder so you can save it to your Gallery and upload directly to YouTube!)*
+*(Tap once — downloads directly to your phone/PC Downloads folder so you can save straight to Gallery and upload to YouTube!)*
 
-## 🎞️ Download Individual Scene Clips (12 Clips)
+## 🎞️ Download Individual Animated Scene Clips (12 Clips)
 
 | Clip | Scene | Download |
 |---|---|---|
@@ -26,6 +26,3 @@ YouTube-ready **16:9 HD Hindi 3D Cartoon Video** (`1280×720`, `24 fps`, H.264/A
 | सीन 9 | जादुई सितारा वापस आया (32.97s) | [09_scene9.mp4](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/clips/09_scene9.mp4) |
 | सीन 10 | जंगल में खुशियों की बारिश (34.73s) | [10_scene10.mp4](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/clips/10_scene10.mp4) |
 | Outro | अगली कहानी में मिलेंगे! (5.30s) | [11_end.mp4](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/clips/11_end.mp4) |
-
-## 🖼️ YouTube Thumbnail
-- [thumbnail.jpg](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/thumbnail.jpg)
