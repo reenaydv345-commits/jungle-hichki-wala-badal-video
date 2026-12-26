@@ -1,15 +1,14 @@
-# 🎬 जंगल में आया हिचकी वाला बादल! (Real-Walk & Role-Based Edition v4) ☁️🌳
+# 🎬 जंगल में आया हिचकी वाला बादल! (Cinema Walk & Talk v5) ☁️🌳
 
-YouTube-ready **16:9 HD Hindi 3D Animated Cartoon Video** (`1280×720`, `24 fps`, H.264/AAC, `4:41`, `40.7 MB`) featuring **गोलू, चिंटू, मिन्नी और मिट्ठू**:
-- **Role- & name-based scene entrances:** Characters enter strictly when their name or dialogue line begins!
-- **Real-life animal walk cycles (16-phase articulated gaits):** Elephant alternating leg stride + ear/tail sway, Monkey bipedal stride + hand/tail sway, Rabbit real intermittent hop-pause-hop gait, and Parrot independent outer wing hinge flapping with flap-and-glide rhythm!
-- **Natural sunlit Indian village surroundings:** Village huts, rising sun, flying birds, drifting sky clouds, butterflies, breeze pollen, blinking eyelids & voice-synced lip-sync!
+YouTube-ready **16:9 HD Hindi 3D Animated Cartoon Video** (`1280×720`, `24 fps`, H.264/AAC, `4:41`, `41.8 MB`) featuring **गोलू, चिंटू, मिन्नी और मिट्ठू**:
+- **True 3/4 Side-View Walking & Action Poses:** Real alternating walking strides for Chintu & Golu, Chintu naturally holding bananas in his arms, mid-air bunny-hop pose for Minni, and wings-up/wings-down flight for Mitthu!
+- **Natural Village Lighting & Cinema Camera:** Warm sunlit village color-matching on characters, directional ground shadows, flying birds, drifting sky clouds, butterflies, blinking eyelids, voice-synced lip-sync, and smooth camera focus on the active speaker!
 
-![Real-Walk v4 Thumbnail](thumbnail_v4.jpg)
+![Cinema v5 Thumbnail](thumbnail_v5.jpg)
 
-## ⬇️ Download Full Real-Walk v4 Video (for YouTube / Gallery)
+## ⬇️ Download Full Cinema v5 Video (for YouTube / Gallery)
 
-👉 **[Download jungle_village_realwalk_v4.mp4 (40.7 MB)](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/jungle_village_realwalk_v4.mp4)**
+👉 **[Download jungle_village_cinema_v5.mp4 (41.8 MB)](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/jungle_village_cinema_v5.mp4)**
 
 *(Tap once — downloads directly to your phone/PC Downloads folder so you can save straight to your Gallery and upload to YouTube!)*
 
@@ -31,4 +30,4 @@ YouTube-ready **16:9 HD Hindi 3D Animated Cartoon Video** (`1280×720`, `24 fps`
 | Outro | अगली कहानी में मिलेंगे! (5.30s) | [11_end.mp4](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/clips/11_end.mp4) |
 
 ## 🖼️ YouTube Thumbnail
-- [thumbnail_v4.jpg](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/thumbnail_v4.jpg)
+- [thumbnail_v5.jpg](https://github.com/reenaydv345-commits/jungle-hichki-wala-badal-video/raw/main/thumbnail_v5.jpg)
